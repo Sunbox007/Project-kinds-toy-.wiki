@@ -1,12 +1,47 @@
 # Goal: 
-My project is to make a video game by using arduino. This game is able to be played with two kids, so that they can enjoy their time together. I plan to design a chess game. 
+My project is to make a video game by using arduino. 
 
-## Stuff:
-A scream, Ardiuno,buttons,wires,a box
+This game is able to be played with two kids, so that they can enjoy their time together. 
 
-### Process: 
-First, I want to make a box to hold a scream and put the arduino under the scream. After we set the location, we start to set buttons which can select the pieces and move pieces. I would like to connect these devices and upload code to make this work. In my opinion, we could use buttons to move pieces and two people can play together.
+I plan to design a Ping Pang game. 
 
-#### Comments: Since this topic has been made by a lot of people, and I can find a lot of code and instructions for the project. Most online projects are made to play with the system, I want to make it play with other users.The difficult part is to code the logic of chess games and connection to the scream.
+Children could use buttons to control two rackets and move it up or down on the screen. 
+
+They will try to catch the ball and kick it back to the other one. 
+
+If one person is not able to take the ball, then we will give the winer one point, and start the game again. 
+
+The one who gets 7 points first is the winner.
+
+## materials:
+A Lcd screen
+
+An Arduino Uno
+
+4 buttons
+
+Several wires
+
+2 resistance
+
+### Design: 
+I separated my code to 3 parts, for each part will control one situation of the game.
+
+The first part shows "Lick random button to begin the game".
+
+The second part has a ball and two rackets in it.
+
+After some delay, the game will start and the ball will move to one player.
+
+If a player catches the ball, it will change the moving direction to the opponent.
+
+If the other user catches too, then just change another direction of the ball.
+
+For the third part will begin after the user wins once, adn show who gets points.
+
+After counting the points it calls the second part again.
+
+The game ends when a person gets over 7 points.
+
 
 
