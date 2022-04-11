@@ -13,7 +13,7 @@ If one person is not able to take the ball, then we will give the winer one poin
 
 The one who gets 7 points first is the winner.
 
-## materials:
+## Materials:
 A Lcd screen
 
 An Arduino Uno
