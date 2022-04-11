@@ -24,6 +24,8 @@ Several wires
 
 2 resistance
 
+***
+
 ### Design: 
 I separated my code to 3 parts, for each part will control one situation of the game.
 
