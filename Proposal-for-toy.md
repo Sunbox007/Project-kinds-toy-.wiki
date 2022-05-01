@@ -17,7 +17,7 @@ The one who gets 7 points first is the winner.
 
 
 ## Materials:
-A Lcd screen
+A OLcd screen
 
 An Arduino Uno
 
@@ -25,14 +25,14 @@ An Arduino Uno
 
 Several wires
 
-2 resistance
+several resistances
 
 ***
 
 ### Design: 
 I separated my code to 3 parts, for each part will control one situation of the game.
 
-The first part shows "Lick random button to begin the game".
+The first part ask users click random button to begin the game.
 
 The second part has a ball and two rackets in it.
 
@@ -42,9 +42,9 @@ If a player catches the ball, it will change the moving direction to the opponen
 
 If the other user catches too, then just change another direction of the ball.
 
-For the third part will begin after the user wins once, adn show who gets points.
+For the third part will begin after the user wins once, and show who gets points.
 
-After counting the points it calls the second part again.
+After counting the points it calls the second part start again.
 
 The game ends when a person gets over 7 points.
 
