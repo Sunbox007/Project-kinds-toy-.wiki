@@ -17,7 +17,7 @@ The one who gets 7 points first is the winner.
 
 
 ## Materials:
-A OLED screen
+A LCD screen
 
 An Arduino Uno
 
